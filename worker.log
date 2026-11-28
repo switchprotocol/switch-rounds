@@ -3930,3 +3930,7 @@
 2026-11-28T18:08:18.772Z round 1625 exit 0 budget $1.10 · eligible 1 · excluded 4 (GME:low-volume, META:low-volume, MSTR:low-volume, SPCX:low-volume) | ROLLED: budget-floor
 2026-11-28T18:08:35.093Z round 1626 exit 0 budget $1.10 · eligible 1 · excluded 4 (GME:low-volume, META:low-volume, NVDA:stale-oracle, SPCX:low-volume) | ROLLED: budget-floor
 2026-11-28T18:08:36.749Z once: done, 0 failure(s)
+2026-11-28T20:10:52.871Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-11-28T20:11:14.820Z round 1627 exit 0 budget $1.10 · eligible 0 · excluded 4 (META:stale-oracle, MSTR:low-volume, NVDA:stale-oracle, SPCX:low-volume) | ROLLED: empty-set
+2026-11-28T20:11:35.836Z round 1628 exit 0 budget $1.10 · eligible 0 · excluded 4 (META:stale-oracle, MSTR:low-volume, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-28T20:11:37.915Z once: done, 0 failure(s)
