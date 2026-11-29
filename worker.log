@@ -3967,3 +3967,5 @@
 2026-11-29T17:36:12.184Z round 1648 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
 2026-11-29T17:36:32.450Z round 1649 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
 2026-11-29T17:36:33.749Z once: done, 0 failure(s)
+2026-11-29T17:55:29.492Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-11-29T17:55:32.059Z once: done, 0 failure(s)
