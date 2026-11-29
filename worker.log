@@ -3956,3 +3956,14 @@
 2026-11-29T08:36:37.101Z once: done, 0 failure(s)
 2026-11-29T08:53:00.150Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
 2026-11-29T08:53:01.885Z once: done, 0 failure(s)
+2026-11-29T17:33:44.698Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-11-29T17:34:03.733Z round 1641 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T17:34:21.373Z round 1642 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T17:34:39.437Z round 1643 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T17:34:57.702Z round 1644 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T17:35:17.370Z round 1645 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T17:35:36.785Z round 1646 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T17:35:53.691Z round 1647 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T17:36:12.184Z round 1648 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T17:36:32.450Z round 1649 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T17:36:33.749Z once: done, 0 failure(s)
