@@ -3969,3 +3969,11 @@
 2026-11-29T17:36:33.749Z once: done, 0 failure(s)
 2026-11-29T17:55:29.492Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
 2026-11-29T17:55:32.059Z once: done, 0 failure(s)
+2026-11-29T23:52:52.556Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-11-29T23:53:17.819Z round 1650 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T23:53:42.505Z round 1651 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T23:54:06.390Z round 1652 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T23:54:30.451Z round 1653 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T23:54:55.581Z round 1654 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T23:55:19.395Z round 1655 exit 0 budget $1.10 · eligible 0 · excluded 5 (GME:stale-oracle, META:stale-oracle, MSTR:stale-oracle, NVDA:stale-oracle, SPCX:stale-oracle) | ROLLED: empty-set
+2026-11-29T23:55:21.475Z once: done, 0 failure(s)
