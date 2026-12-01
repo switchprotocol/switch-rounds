@@ -4011,3 +4011,15 @@
 2026-11-30T23:26:54.089Z round 1678 exit 0 budget $1.11 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
 2026-11-30T23:27:12.095Z round 1679 exit 0 budget $1.11 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
 2026-11-30T23:27:14.247Z once: done, 0 failure(s)
+2026-12-01T09:51:37.970Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-12-01T09:52:10.165Z round 1680 exit 0 budget $1.14 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T09:52:39.760Z round 1681 exit 0 budget $1.14 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T09:53:08.513Z round 1682 exit 0 budget $1.14 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T09:53:39.650Z round 1683 exit 0 budget $1.14 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-01T09:54:06.862Z round 1684 exit 0 budget $1.14 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-01T09:54:32.655Z round 1685 exit 0 budget $1.14 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T09:54:57.476Z round 1686 exit 0 budget $1.14 · eligible 2 · excluded 2 (META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T09:55:21.921Z round 1687 exit 0 budget $1.14 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T09:55:47.262Z round 1688 exit 0 budget $1.14 · eligible 2 · excluded 2 (META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T09:56:12.326Z round 1689 exit 0 budget $1.14 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T09:56:14.100Z once: done, 0 failure(s)
