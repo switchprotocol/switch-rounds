@@ -4023,3 +4023,12 @@
 2026-12-01T09:55:47.262Z round 1688 exit 0 budget $1.14 · eligible 2 · excluded 2 (META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
 2026-12-01T09:56:12.326Z round 1689 exit 0 budget $1.14 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
 2026-12-01T09:56:14.100Z once: done, 0 failure(s)
+2026-12-01T16:10:37.116Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-12-01T16:11:10.217Z round 1690 exit 0 budget $1.13 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T16:11:44.140Z round 1691 exit 0 budget $1.13 · eligible 3 · excluded 1 (SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T16:12:19.051Z round 1692 exit 0 budget $1.13 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-01T16:12:52.176Z round 1693 exit 0 budget $1.13 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-01T16:13:21.521Z round 1694 exit 0 budget $1.13 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T16:13:53.714Z round 1695 exit 0 budget $1.13 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-01T16:14:21.719Z round 1696 exit 0 budget $1.13 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-01T16:14:23.808Z once: done, 0 failure(s)
