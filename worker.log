@@ -4032,3 +4032,21 @@
 2026-12-01T16:13:53.714Z round 1695 exit 0 budget $1.13 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
 2026-12-01T16:14:21.719Z round 1696 exit 0 budget $1.13 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
 2026-12-01T16:14:23.808Z once: done, 0 failure(s)
+2026-12-02T07:45:11.428Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-12-02T07:45:29.624Z round 1697 exit 0 budget $1.11 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-02T07:45:47.848Z round 1698 exit 0 budget $1.11 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-02T07:46:06.745Z round 1699 exit 0 budget $1.11 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-02T07:46:23.192Z round 1700 exit 0 budget $1.11 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-02T07:46:40.793Z round 1701 exit 0 budget $1.11 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-02T07:46:59.004Z round 1702 exit 0 budget $1.11 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-02T07:47:17.233Z round 1703 exit 0 budget $1.11 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-02T07:47:33.431Z round 1704 exit 0 budget $1.11 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-02T07:47:50.811Z round 1705 exit 0 budget $1.11 · eligible 2 · excluded 2 (META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-02T07:48:05.901Z round 1706 exit 0 budget $1.11 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-02T07:48:21.374Z round 1707 exit 0 budget $1.11 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-02T07:48:38.375Z round 1708 exit 0 budget $1.11 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-02T07:48:51.835Z round 1709 exit 1             throw new RpcRequestError({ | RpcRequestError: RPC Request failed.
+2026-12-02T07:50:24.969Z round 1709 exit 0 budget $1.12 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-02T07:50:47.016Z round 1710 exit 0 budget $1.12 · eligible 2 · excluded 2 (META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-02T07:51:08.694Z round 1711 exit 0 budget $1.12 · eligible 2 · excluded 2 (MSTR:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-02T07:51:10.055Z once: done, 0 failure(s)
