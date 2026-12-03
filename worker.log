@@ -4058,3 +4058,19 @@
 2026-12-02T13:57:46.071Z round 1716 exit 0 budget $1.12 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
 2026-12-02T13:58:11.476Z round 1717 exit 0 budget $1.12 · eligible 2 · excluded 3 (GME:low-volume, MSTR:low-volume, SPCX:low-volume) | ROLLED: budget-floor
 2026-12-02T13:58:13.423Z once: done, 0 failure(s)
+2026-12-03T10:02:21.708Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-12-03T10:02:50.355Z round 1718 exit 0 budget $1.02 · eligible 3 · excluded 1 (SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T10:03:17.457Z round 1719 exit 0 budget $1.02 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T10:03:41.355Z round 1720 exit 0 budget $1.02 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T10:04:04.949Z round 1721 exit 0 budget $1.02 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T10:04:30.567Z round 1722 exit 0 budget $1.02 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-03T10:04:57.275Z round 1723 exit 0 budget $1.02 · eligible 3 · excluded 1 (META:low-volume) | ROLLED: budget-floor
+2026-12-03T10:05:20.871Z round 1724 exit 0 budget $1.02 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T10:05:44.126Z round 1725 exit 0 budget $1.02 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T10:06:05.443Z round 1726 exit 0 budget $1.02 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T10:06:28.910Z round 1727 exit 0 budget $1.02 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T10:06:46.480Z round 1728 exit 1 /home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractError.ts:82 |   return new ContractFunctionExecutionError(cause as BaseError, { | ContractFunctionExecutionError: Execution reverted with reason: gas required exceeds allowance (4201826). |     at getContractError (/home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContrac
+2026-12-03T10:08:05.104Z round 1728 exit 1 /home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractError.ts:82 |   return new ContractFunctionExecutionError(cause as BaseError, { | ContractFunctionExecutionError: Execution reverted with reason: gas required exceeds allowance (4204307). |     at getContractError (/home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContrac
+2026-12-03T10:10:22.613Z round 1728 exit 1 /home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractError.ts:82 |   return new ContractFunctionExecutionError(cause as BaseError, { | ContractFunctionExecutionError: Execution reverted with reason: gas required exceeds allowance (4189876). |     at getContractError (/home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContrac
+2026-12-03T10:13:22.711Z round 1728 failed 3 times
+2026-12-03T10:13:25.083Z once: done, 1 failure(s)
