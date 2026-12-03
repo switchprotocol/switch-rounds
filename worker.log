@@ -4074,3 +4074,22 @@
 2026-12-03T10:10:22.613Z round 1728 exit 1 /home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractError.ts:82 |   return new ContractFunctionExecutionError(cause as BaseError, { | ContractFunctionExecutionError: Execution reverted with reason: gas required exceeds allowance (4189876). |     at getContractError (/home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContrac
 2026-12-03T10:13:22.711Z round 1728 failed 3 times
 2026-12-03T10:13:25.083Z once: done, 1 failure(s)
+2026-12-03T16:38:28.697Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-12-03T16:39:32.959Z round 1728 exit 0 budget $1.08 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T16:40:33.071Z round 1729 exit 0 budget $1.08 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T16:41:37.060Z round 1730 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T16:42:38.062Z round 1731 exit 0 budget $1.08 · eligible 3 · excluded 1 (META:low-volume) | ROLLED: budget-floor
+2026-12-03T16:43:36.665Z round 1732 exit 0 budget $1.08 · eligible 1 · excluded 4 (GME:low-volume, META:low-volume, MSTR:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T16:44:35.312Z round 1733 exit 0 budget $1.08 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-03T16:45:38.331Z round 1734 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T16:46:35.029Z round 1735 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T16:47:30.318Z round 1736 exit 0 budget $1.08 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T16:48:24.246Z round 1737 exit 0 budget $1.08 · eligible 3 · excluded 1 (SPCX:low-volume) | ROLLED: budget-floor
+2026-12-03T16:49:17.265Z round 1738 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T16:50:13.250Z round 1739 exit 0 budget $1.08 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-03T16:51:01.241Z round 1740 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T16:51:45.970Z round 1741 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T16:52:28.770Z round 1742 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T16:53:08.921Z round 1743 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T16:53:41.590Z round 1744 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-03T16:53:44.799Z once: done, 0 failure(s)
