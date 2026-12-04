@@ -4110,3 +4110,7 @@
 2026-12-04T07:11:27.763Z round 1758 exit 0 budget $1.04 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
 2026-12-04T07:11:53.232Z round 1759 exit 0 budget $1.04 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
 2026-12-04T07:11:55.561Z once: done, 0 failure(s)
+2026-12-04T09:11:27.434Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-12-04T09:11:46.523Z round 1760 exit 0 budget $1.03 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-04T09:12:03.370Z round 1761 exit 0 budget $1.03 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-04T09:12:05.627Z once: done, 0 failure(s)
