@@ -4093,3 +4093,20 @@
 2026-12-03T16:53:08.921Z round 1743 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
 2026-12-03T16:53:41.590Z round 1744 exit 0 budget $1.08 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
 2026-12-03T16:53:44.799Z once: done, 0 failure(s)
+2026-12-04T07:06:28.656Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-12-04T07:06:54.540Z round 1745 exit 0 budget $1.04 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-04T07:07:16.382Z round 1746 exit 0 budget $1.04 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-04T07:07:39.321Z round 1747 exit 0 budget $1.04 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-04T07:07:59.766Z round 1748 exit 0 budget $1.04 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-04T07:08:20.143Z round 1749 exit 0 budget $1.04 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-04T07:08:40.200Z round 1750 exit 0 budget $1.04 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-04T07:08:57.888Z round 1751 exit 0 budget $1.04 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-04T07:09:17.930Z round 1752 exit 0 budget $1.04 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-04T07:09:36.925Z round 1753 exit 0 budget $1.04 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-04T07:09:57.782Z round 1754 exit 0 budget $1.04 · eligible 2 · excluded 3 (GME:low-volume, META:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-04T07:10:18.061Z round 1755 exit 0 budget $1.04 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-04T07:10:39.674Z round 1756 exit 0 budget $1.04 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-04T07:11:03.976Z round 1757 exit 0 budget $1.04 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-04T07:11:27.763Z round 1758 exit 0 budget $1.04 · eligible 4 · excluded 1 (GME:low-volume) | ROLLED: budget-floor
+2026-12-04T07:11:53.232Z round 1759 exit 0 budget $1.04 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-04T07:11:55.561Z once: done, 0 failure(s)
