@@ -4114,3 +4114,11 @@
 2026-12-04T09:11:46.523Z round 1760 exit 0 budget $1.03 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
 2026-12-04T09:12:03.370Z round 1761 exit 0 budget $1.03 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
 2026-12-04T09:12:05.627Z once: done, 0 failure(s)
+2026-12-04T16:46:15.500Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-12-04T16:46:59.051Z round 1762 exit 0 budget $1.03 · eligible 3 · excluded 2 (GME:low-volume, META:low-volume) | ROLLED: budget-floor
+2026-12-04T16:47:40.707Z round 1763 exit 0 budget $1.03 · eligible 3 · excluded 2 (GME:low-volume, SPCX:low-volume) | ROLLED: budget-floor
+2026-12-04T16:48:16.762Z round 1764 exit 1 /home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractError.ts:82 |   return new ContractFunctionExecutionError(cause as BaseError, { | ContractFunctionExecutionError: Execution reverted with reason: gas required exceeds allowance (80939). |     at getContractError (/home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractE
+2026-12-04T16:49:56.102Z round 1764 exit 1 /home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractError.ts:82 |   return new ContractFunctionExecutionError(cause as BaseError, { | ContractFunctionExecutionError: Execution reverted with reason: gas required exceeds allowance (81044). |     at getContractError (/home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractE
+2026-12-04T16:52:29.568Z round 1764 exit 1 /home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractError.ts:82 |   return new ContractFunctionExecutionError(cause as BaseError, { | ContractFunctionExecutionError: Execution reverted with reason: gas required exceeds allowance (81077). |     at getContractError (/home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractE
+2026-12-04T16:55:29.597Z round 1764 failed 3 times
+2026-12-04T16:55:32.170Z once: done, 1 failure(s)
