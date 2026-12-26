@@ -4896,3 +4896,9 @@
 2026-12-26T13:19:57.990Z round 1764 exit 1             throw new RpcRequestError({ | RpcRequestError: RPC Request failed.
 2026-12-26T13:22:58.064Z round 1764 failed 3 times
 2026-12-26T13:22:59.550Z once: done, 1 failure(s)
+2026-12-26T17:58:10.370Z LIVE worker started → /home/runner/work/switch-rounds/switch-rounds/data (once)
+2026-12-26T18:00:48.282Z round 1764 exit 1 /home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractError.ts:82 |   return new ContractFunctionExecutionError(cause as BaseError, { | ContractFunctionExecutionError: Execution reverted with reason: gas required exceeds allowance (45059). |     at getContractError (/home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractE
+2026-12-26T18:03:38.751Z round 1764 exit 1 /home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractError.ts:82 |   return new ContractFunctionExecutionError(cause as BaseError, { | ContractFunctionExecutionError: Execution reverted with reason: gas required exceeds allowance (45023). |     at getContractError (/home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractE
+2026-12-26T18:07:30.118Z round 1764 exit 1 /home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractError.ts:82 |   return new ContractFunctionExecutionError(cause as BaseError, { | ContractFunctionExecutionError: Execution reverted with reason: gas required exceeds allowance (45037). |     at getContractError (/home/runner/work/switch-rounds/switch-rounds/dapp/node_modules/viem/utils/errors/getContractE
+2026-12-26T18:10:30.215Z round 1764 failed 3 times
+2026-12-26T18:10:32.271Z once: done, 1 failure(s)
